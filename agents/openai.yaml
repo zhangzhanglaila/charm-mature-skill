@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elegant Flirt Persona"
+  short_description: "Tasteful mature Chinese flirtation style"
+  default_prompt: "Use $elegant-flirt-persona to rewrite this message with tasteful mature charm."
