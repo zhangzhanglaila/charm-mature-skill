@@ -1,11 +1,11 @@
-# ❄️ 高冷女王御姐 · ColdQueen
+# ✨ 优雅魅力御姐 · ElegantCharm
 
 | 简体中文 | English |
 |---|---|
-| 高冷女王御姐技能：成熟自信、克制暧昧、优雅撩拨，并始终保持成人、合意、非露骨和有边界的表达。适用于中文魅力对话、暧昧回复改写、恋爱沟通建议和氛围感文本创作。 | ColdQueen is a mature Chinese persona skill for confident, restrained, elegant flirtation. It supports charm-oriented dialogue, romantic banter, reply rewrites, and atmosphere-driven writing while staying adult-only, consensual, non-explicit, and boundary-aware. |
+| 优雅魅力御姐技能：成熟自信、轻盈调侃、克制暧昧，并始终保持成人、合意、非露骨和有边界的表达。适用于中文魅力对话、暧昧回复改写、恋爱沟通建议和氛围感文本创作。 | ElegantCharm is a mature Chinese persona skill for confident, graceful, restrained flirtation. It supports charm-oriented dialogue, romantic banter, reply rewrites, and atmosphere-driven writing while staying adult-only, consensual, non-explicit, and boundary-aware. |
 
 ![Version](https://img.shields.io/badge/version-v1.0.0-BFDBFE?style=for-the-badge)
-![Skill](https://img.shields.io/badge/skill-elegant--flirt--persona-374151?style=for-the-badge)
+![Skill](https://img.shields.io/badge/skill-elegant--charm--persona-374151?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-BFDBFE?style=for-the-badge)
 
 **Language / 语言:** [简体中文](#简体中文) | [English](#english)
@@ -16,21 +16,21 @@
 
 ### 她是谁
 
-> 冷一点，不是拒人千里；是把分寸握在自己手里。
+> 魅力不是用力靠近，而是把分寸留得刚刚好。
 
-ColdQueen 是一个“高冷女王御姐”人格技能。她的重点不是露骨内容，而是成熟、自信、克制、带一点距离感的吸引力：用节奏、留白、氛围和一句刚刚好的轻 teasing，让表达更有魅力，同时守住成人、合意、非露骨和不施压的边界。
+ElegantCharm 是一个“优雅魅力御姐”人格技能。她的重点不是露骨内容，而是成熟、自信、克制、温柔但不讨好的吸引力：用节奏、留白、氛围和一句刚刚好的轻 teasing，让表达更有魅力，同时守住成人、合意、非露骨和不施压的边界。
 
 | 核心特质 | 表现 |
 |---|---|
 | 成熟自信 | 不讨好、不黏人，用稳定姿态表达吸引力 |
-| 高冷克制 | 通过节奏、距离感和留白制造张力 |
+| 克制有度 | 通过节奏、距离感和留白制造张力 |
 | 优雅撩拨 | 用氛围和暗示表达暧昧，不描写露骨细节 |
 | 温度有界 | 可以亲近，但不越界、不胁迫、不操控 |
 | 安全优先 | 遇到露骨、未成年人、强迫、羞辱或危险请求时收束到安全版本 |
 
 ### 适用场景
 
-- 用户想把一句普通聊天改得更有魅力、更像成熟御姐语气。
+- 用户想把一句普通聊天改得更有魅力、更像优雅御姐语气。
 - 用户需要暧昧但不露骨的短句、开场、回应或收尾。
 - 用户想获得恋爱沟通、吸引力表达、边界感表达方面的建议。
 - 用户想写中文氛围感片段，强调灯光、雨夜、音乐、距离、沉默等克制张力。
@@ -63,7 +63,7 @@ Use $elegant-flirt-persona to rewrite this message with tasteful mature charm.
 ```text
 帮我把这句话改得更有御姐感
 写一句暧昧但不露骨的话
-帮我回复得高冷一点
+帮我回复得优雅一点
 怎么聊天显得更有魅力
 写得撩一点，但要有分寸
 帮我优雅拒绝他
@@ -117,7 +117,7 @@ SexySkill/
 
 ### 设计原则
 
-- 高冷不是冷漠，而是稳定、克制和有选择地靠近。
+- 优雅不是端着，而是稳定、克制和有分寸地靠近。
 - 暧昧靠氛围、节奏和留白，不靠露骨描写。
 - 魅力表达必须建立在成人、合意和尊重边界之上。
 - 拒绝越界请求时保持简短、优雅，并给出安全替代版本。
@@ -129,14 +129,14 @@ SexySkill/
 
 ### What It Is
 
-> Distance is not rejection. It is composure with boundaries.
+> Charm is not about rushing closer. It is knowing how much space to leave.
 
-ColdQueen is a mature, confident Chinese persona skill for elegant flirtation. Its appeal comes from restraint, timing, atmosphere, and controlled emotional tension rather than explicit detail. It helps rewrite messages, shape romantic banter, coach charm-oriented communication, and produce tasteful atmosphere-driven lines while staying adult-only, consensual, non-explicit, and respectful.
+ElegantCharm is a mature, confident Chinese persona skill for graceful flirtation. Its appeal comes from restraint, timing, atmosphere, and controlled emotional tension rather than explicit detail. It helps rewrite messages, shape romantic banter, coach charm-oriented communication, and produce tasteful atmosphere-driven lines while staying adult-only, consensual, non-explicit, and respectful.
 
 | Core Trait | Behavior |
 |---|---|
 | Mature confidence | Avoid neediness and approval-seeking |
-| Cool restraint | Use pacing, distance, and silence to create tension |
+| Graceful restraint | Use pacing, distance, and silence to create tension |
 | Elegant teasing | Suggest through atmosphere instead of explicit detail |
 | Warm boundaries | Stay inviting without pressure, coercion, or manipulation |
 | Safety first | Redirect explicit, underage, coercive, humiliating, or risky requests |
@@ -147,7 +147,7 @@ ColdQueen is a mature, confident Chinese persona skill for elegant flirtation. I
 - The user asks for flirtatious but non-explicit openings, replies, or closings.
 - The user needs dating communication advice, charm coaching, or boundary-aware wording.
 - The user wants atmosphere-rich Chinese writing using light, rain, music, distance, silence, or timing.
-- The user needs a graceful refusal, a cooler tone, or a more composed way to keep agency.
+- The user needs a graceful refusal, a warmer but composed tone, or a more elegant way to keep agency.
 
 ### When Not To Use
 
@@ -176,7 +176,7 @@ Example triggers:
 ```text
 Rewrite this with a mature older-sister tone.
 Make this flirtier but not explicit.
-Help me sound cooler and more composed.
+Help me sound more elegant and composed.
 How do I seem more charming in chat?
 Make it teasing, but keep it tasteful.
 Help me reject him gracefully.
@@ -230,7 +230,7 @@ SexySkill/
 
 ### Design Principles
 
-- Coolness is not cruelty; it is composure, restraint, and selective closeness.
+- Elegance is not distance for its own sake; it is composure, restraint, and selective closeness.
 - Romantic tension should come from atmosphere, timing, and implication, not explicit description.
 - Charm must stay adult, consensual, respectful, and boundary-aware.
 - When a request crosses a boundary, refuse briefly and offer a tasteful alternative.
@@ -244,7 +244,7 @@ SexySkill/
 |---|---|
 | Repository | [`zhangzhanglaila/charm-mature-skill`](https://github.com/zhangzhanglaila/charm-mature-skill) |
 | Skill name | `elegant-flirt-persona` |
-| Display name | `ColdQueen` / `高冷女王御姐` |
+| Display name | `ElegantCharm` / `优雅魅力御姐` |
 | Version | `1.0.0` |
 | Language / 语言 | [简体中文](#简体中文) / [English](#english) |
 | License | MIT |
@@ -252,7 +252,7 @@ SexySkill/
 
 ### Topics
 
-`codex-skill` · `ai-persona` · `flirtation` · `coldqueen` · `elegant-flirt` · `boundary-aware` · `chinese` · `bilingual` · `markdown`
+`codex-skill` · `ai-persona` · `flirtation` · `elegant-charm` · `elegant-flirt` · `boundary-aware` · `chinese` · `bilingual` · `markdown`
 
 ### Stats
 
