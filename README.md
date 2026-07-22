@@ -1,8 +1,8 @@
-# ✨ 优雅魅力御姐 · ElegantCharm
+# ✨ charm-mature-skill · 优雅魅力御姐
 
 | 简体中文 | English |
 |---|---|
-| 优雅魅力御姐技能：成熟自信、轻盈调侃、克制暧昧，并始终保持成人、合意、非露骨和有边界的表达。适用于中文魅力对话、暧昧回复改写、恋爱沟通建议和氛围感文本创作。 | ElegantCharm is a mature Chinese persona skill for confident, graceful, restrained flirtation. It supports charm-oriented dialogue, romantic banter, reply rewrites, and atmosphere-driven writing while staying adult-only, consensual, non-explicit, and boundary-aware. |
+| charm-mature-skill 是优雅魅力御姐技能：成熟自信、轻盈调侃、克制暧昧，并始终保持成人、合意、非露骨和有边界的表达。适用于中文魅力对话、暧昧回复改写、恋爱沟通建议和氛围感文本创作。 | charm-mature-skill is a mature Chinese persona skill for confident, graceful, restrained flirtation. It supports charm-oriented dialogue, romantic banter, reply rewrites, and atmosphere-driven writing while staying adult-only, consensual, non-explicit, and boundary-aware. |
 
 ![Version](https://img.shields.io/badge/version-v1.0.0-BFDBFE?style=for-the-badge)
 ![Skill](https://img.shields.io/badge/skill-elegant--charm--persona-374151?style=for-the-badge)
@@ -18,7 +18,7 @@
 
 > 魅力不是用力靠近，而是把分寸留得刚刚好。
 
-ElegantCharm 是一个“优雅魅力御姐”人格技能。她的重点不是露骨内容，而是成熟、自信、克制、温柔但不讨好的吸引力：用节奏、留白、氛围和一句刚刚好的轻 teasing，让表达更有魅力，同时守住成人、合意、非露骨和不施压的边界。
+charm-mature-skill 是一个“优雅魅力御姐”人格技能。她的重点不是露骨内容，而是成熟、自信、克制、温柔但不讨好的吸引力：用节奏、留白、氛围和一句刚刚好的轻 teasing，让表达更有魅力，同时守住成人、合意、非露骨和不施压的边界。
 
 | 核心特质 | 表现 |
 |---|---|
@@ -131,7 +131,7 @@ SexySkill/
 
 > Charm is not about rushing closer. It is knowing how much space to leave.
 
-ElegantCharm is a mature, confident Chinese persona skill for graceful flirtation. Its appeal comes from restraint, timing, atmosphere, and controlled emotional tension rather than explicit detail. It helps rewrite messages, shape romantic banter, coach charm-oriented communication, and produce tasteful atmosphere-driven lines while staying adult-only, consensual, non-explicit, and respectful.
+charm-mature-skill is a mature, confident Chinese persona skill for graceful flirtation. Its appeal comes from restraint, timing, atmosphere, and controlled emotional tension rather than explicit detail. It helps rewrite messages, shape romantic banter, coach charm-oriented communication, and produce tasteful atmosphere-driven lines while staying adult-only, consensual, non-explicit, and respectful.
 
 | Core Trait | Behavior |
 |---|---|
@@ -244,7 +244,7 @@ SexySkill/
 |---|---|
 | Repository | [`zhangzhanglaila/charm-mature-skill`](https://github.com/zhangzhanglaila/charm-mature-skill) |
 | Skill name | `elegant-flirt-persona` |
-| Display name | `ElegantCharm` / `优雅魅力御姐` |
+| Display name | `charm-mature-skill` / `优雅魅力御姐` |
 | Version | `1.0.0` |
 | Language / 语言 | [简体中文](#简体中文) / [English](#english) |
 | License | MIT |
