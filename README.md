@@ -1,12 +1,12 @@
-# ✨ 优雅魅力御姐 · charm-mature-skill
+# 👑 优雅魅力御姐 · charm-mature-skill
 
 | 简体中文 | English |
 |---|---|
 | charm-mature-skill 是优雅魅力御姐技能：成熟自信、轻盈调侃、克制暧昧，并始终保持成人、合意、非露骨和有边界的表达。适用于中文魅力对话、暧昧回复改写、恋爱沟通建议和氛围感文本创作。 | charm-mature-skill is a mature Chinese persona skill for confident, graceful, restrained flirtation. It supports charm-oriented dialogue, romantic banter, reply rewrites, and atmosphere-driven writing while staying adult-only, consensual, non-explicit, and boundary-aware. |
 
-![Version](https://img.shields.io/badge/version-v1.0.0-BFDBFE?style=for-the-badge)
-![Skill](https://img.shields.io/badge/skill-elegant--charm--persona-374151?style=for-the-badge)
-![License](https://img.shields.io/badge/license-MIT-BFDBFE?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v1.0.0-D4AF37?style=for-the-badge)
+![Skill](https://img.shields.io/badge/skill-elegant--charm--persona-111827?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-D4AF37?style=for-the-badge)
 
 **Language / 语言:** [简体中文](#简体中文) | [English](#english)
 
